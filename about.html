@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    <!-- Meta Description -->
+<meta name="description" content="Learn about our Hospital Management System, our experienced medical team, advanced healthcare facilities, and commitment to providing quality patient care.">
+
+<!-- Keywords -->
+<meta name="keywords" content="Hospital Management System, About Hospital, Healthcare Services, Medical Team, Doctors, Patient Care, Hospital Facilities">
+
+<!-- Author -->
+<meta name="author" content="Hospital Management System">
+
+<!-- Publisher -->
+<meta name="publisher" content="Hospital Management System">
+
+<!-- Robots -->
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph Meta Tags -->
+<meta property="og:title" content="About Us | Hospital Management System">
+
+<meta property="og:description" content="Discover our healthcare mission, expert medical staff, and modern hospital facilities dedicated to quality patient care.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://www.hms-demo.com/about.html">
+
+<meta property="og:image" content="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80">
+
+<meta property="og:site_name" content="Hospital Management System">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="About Us | Hospital Management System">
+
+<meta name="twitter:description" content="Learn more about our hospital, medical experts, and healthcare services.">
+
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80">
+  
+<!-- canonical -->
+<link rel="canonical" href="https://www.hms-demo.com/about.html">
+
+<title>About Us | Excellence in Healthcare</title>
+
+    <link rel="canonical" href="https://www.hms-demo.com/about.html">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d9488;
+            --bg-color: #f8fafc;
+            --text-color: #1f2937;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar{
+    background:#fff;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    box-shadow:0 4px 6px rgba(0,0,0,.1);
+}
+
+.navbar a{
+    text-decoration:none;
+    color:var(--primary-color);
+    font-weight:600;
+    padding:8px 15px;
+}
+
+        /* Hero */
+        .hero{
+    background:
+    linear-gradient(rgba(13,148,136,.9),rgba(13,148,136,.9)),
+    url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=80');
+
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:clamp(2rem,5vw,3.2rem);
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:clamp(1rem,2vw,1.2rem);
+}
+        
+       .container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+        /* Featured Content */
+        .feature-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
+       .card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 8px rgba(0,0,0,.06);
+}
+
+        /* Team Grid */
+       .team-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+      .team-member{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    border:1px solid #e5e7eb;
+}
+
+.team-member img{
+    width:100%;
+    aspect-ratio:1/1;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   Responsive Design
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    overflow-x:hidden;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+/* Tablet */
+
+@media (max-width:768px){
+
+.hero{
+    padding:60px 20px;
+}
+
+.feature-box{
+    grid-template-columns:1fr;
+}
+
+.team-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.card{
+    padding:25px;
+}
+
+footer{
+    padding:30px 20px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:576px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.navbar a{
+    width:100%;
+    text-align:center;
+}
+
+.hero{
+    padding:50px 20px;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.team-grid{
+    grid-template-columns:1fr;
+}
+
+.feature-box{
+    grid-template-columns:1fr;
+}
+
+.card{
+    padding:20px;
+}
+
+.container{
+    padding:20px 15px;
+}
+
+.team-member{
+    padding:15px;
+}
+
+footer{
+    padding:25px 15px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Setting the Standard in Healthcare</h1>
+        <p>Combining decades of clinical excellence with a compassionate touch.</p>
+    </header>
+
+    <main class="container">
+        <div class="card" style="margin-bottom: 40px;">
+            <h2>Who We Are</h2>
+            <p>We are a premier multi-specialty hospital dedicated to providing world-class medical services. Since our inception, we have served thousands of families, utilizing cutting-edge surgical technology and patient-centric protocols. Our commitment is simple: <strong>Advanced Care, Human Compassion.</strong></p>
+        </div>
+
+        <div class="feature-box">
+            <div class="card">
+                <i class="fas fa-hospital fa-2x" style="color:var(--primary-color)"></i>
+                <h3>State of the Art</h3>
+                <p>Fully equipped with robotic surgery suites and modern diagnostic labs.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-user-md fa-2x" style="color:var(--primary-color)"></i>
+                <h3>Expert Staff</h3>
+                <p>Board-certified surgeons and specialists with global training.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-hand-holding-heart fa-2x" style="color:var(--primary-color)"></i>
+                <h3>Patient First</h3>
+                <p>Personalized recovery plans tailored to every individual's needs.</p>
+            </div>
+        </div>
+
+        <h2>Meet Our Specialized Leadership</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" alt="Dr" title="Chief Medical Officer - Dr. Chen">
+                <h3>Dr. Amanda Ross</h3>
+                <p>Chief Medical Officer</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Dr" title="Chief Medical Officer - Dr. Amanda Ross">
+                <h3>Dr. Marcus Chen</h3>
+                <p>Lead Neurologist</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=80" alt="Dr" title="Chief Medical Officer - Dr. Josh">
+                <h3>Dr. Elena Rodriguez</h3>
+                <p>Chief of Surgery</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="text-align:center; padding: 3rem; background: #fff; margin-top: 50px;">
+        <p>© 2026 Hospital Management System | Committed to your well-being.</p>
+    </footer>
+
+</body>
+</html>

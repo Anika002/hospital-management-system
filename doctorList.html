@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor List | Hospital Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --primary-color: #0d9488; 
+            --bg-color: #f8fafc; 
+            --text-color: #1f2937; 
+            --accent-color: #e2e8f0;
+        }
+
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-color); 
+            margin: 0; 
+            line-height: 1.6; 
+        }
+
+        /* Navbar */
+        .navbar { background: #fff; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .navbar a { text-decoration: none; color: var(--primary-color); font-weight: 600; margin: 0 15px; }
+
+        /* Hero */
+        .hero { background: var(--primary-color); color: white; padding: 3rem 2rem; text-align: center; }
+
+        /* Table Card Container */
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow-x: auto; }
+
+        /* Table Styling */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background-color: #f1f5f9; color: var(--text-color); padding: 15px; text-align: left; font-weight: 600; text-transform: uppercase; font-size: 0.85rem; }
+        td { padding: 15px; border-bottom: 1px solid var(--accent-color); }
+        tr:hover { background-color: #f8fafc; }
+
+        /* Footer */
+        footer { text-align:center; padding: 2rem; color: #6b7280; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Our Medical Team</h1>
+        <p>Expert healthcare professionals dedicated to your wellness.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Registered Doctors</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Address</th>
+                        <th>Specialization</th>
+                        <th>Date Joined</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Dr. Smith</td><td>123 Main St</td><td>Cardiology</td><td>10/03/2020</td></tr>
+                    <tr><td>2</td><td>Dr. Jones</td><td>456 Oak Ave</td><td>Neurology</td><td>15/07/2021</td></tr>
+                    <tr><td>3</td><td>Dr. Lee</td><td>789 Pine Ln</td><td>Pediatrics</td><td>20/11/2019</td></tr>
+                    <tr><td>4</td><td>Dr. Brown</td><td>101 Elm Rd</td><td>Oncology</td><td>05/01/2022</td></tr>
+                    <tr><td>5</td><td>Dr. Davis</td><td>222 Maple Dr</td><td>Orthopedics</td><td>12/05/2023</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Hospital Management System | Medical Staff Directory</p>
+    </footer>
+
+</body>
+</html>

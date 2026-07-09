@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient List | Hospital Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-color: #0d9488; --bg-color: #f8fafc; --text-color: #1f2937; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar { background: #fff; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .navbar a { text-decoration: none; color: var(--primary-color); font-weight: 600; margin: 0 15px; }
+
+        /* Header */
+        .hero { background: var(--primary-color); color: white; padding: 3rem 2rem; text-align: center; }
+
+        /* Content */
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); overflow-x: auto; }
+
+        /* Table Styling */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th { background-color: #f1f5f9; color: var(--text-color); padding: 15px; text-align: left; font-weight: 600; }
+        td { padding: 15px; border-bottom: 1px solid #e2e8f0; }
+        tr:hover { background-color: #f8fafc; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Patient Directory</h1>
+        <p>Current list of all admitted patients.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Admitted Patients</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Patient Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Admission Date</th>
+                        <th>Room</th>
+                        <th>Medical History</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Doe</td>
+                        <td>45</td>
+                        <td>Male</td>
+                        <td>2025-01-01</td>
+                        <td>Room 101</td>
+                        <td>Hypertension, Diabetes</td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>34</td>
+                        <td>Female</td>
+                        <td>2025-01-02</td>
+                        <td>Room 102</td>
+                        <td>Asthma</td>
+                    </tr>
+                    <tr>
+                        <td>Robert Brown</td>
+                        <td>60</td>
+                        <td>Male</td>
+                        <td>2025-01-03</td>
+                        <td>Room 103</td>
+                        <td>Heart Disease</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer style="text-align:center; padding: 2rem; color: #6b7280;">
+        <p>© 2026 Hospital Management System | Staff Dashboard</p>
+    </footer>
+
+</body>
+</html>

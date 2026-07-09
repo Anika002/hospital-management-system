@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Description -->
+<meta name="description" content="View and manage your Hospital Management System profile, personal information, contact details, and account settings securely.">
+
+<!-- Keywords -->
+<meta name="keywords" content="Hospital Management System, Patient Profile, User Profile, Healthcare Account, Medical Dashboard, Patient Information">
+
+<!-- Author -->
+<meta name="author" content="Hospital Management System">
+
+<!-- Publisher -->
+<meta name="publisher" content="Hospital Management System">
+
+<!-- Robots -->
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="User Profile | Hospital Management System">
+
+<meta property="og:description" content="Manage your patient profile, personal details, and healthcare account securely through the Hospital Management System.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://www.hms-demo.com/profile.html">
+
+<meta property="og:image" content="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=1200&q=80">
+
+<meta property="og:site_name" content="Hospital Management System">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="User Profile | Hospital Management System">
+
+<meta name="twitter:description" content="Access and manage your patient profile and healthcare information securely.">
+
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=1200&q=80">
+    
+    <title>User Profile | Hospital Management System</title>
+
+<link rel="canonical" href="https://www.hms-demo.com/profile.html">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d9488;
+            --bg-color: #f8fafc;
+            --text-color: #1f2937;
+        }
+
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar{
+    background:#fff;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:15px;
+    box-shadow:0 4px 6px rgba(0,0,0,.1);
+}
+
+.navbar a{
+    text-decoration:none;
+    color:var(--primary-color);
+    font-weight:600;
+    padding:8px 15px;
+}
+
+        /* Hero */
+       .hero{
+    background:var(--primary-color);
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:clamp(2rem,5vw,3rem);
+}
+
+.hero p{
+    font-size:clamp(1rem,2vw,1.2rem);
+}
+
+        /* Profile Card */
+       .container{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+       .card{
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 4px 6px rgba(0,0,0,.05);
+}
+       .profile-header{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+       .profile-pic{
+    width:150px;
+    height:150px;
+    max-width:100%;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid var(--primary-color);
+}
+        
+        .profile-details p { margin-bottom: 10px; font-size: 1.1rem; }
+        .profile-details strong { color: var(--primary-color); display: inline-block; width: 100px; }
+
+        /* Buttons */
+        .profile-buttons { display: flex; gap: 15px; margin-top: 20px;  flex-wrap:wrap; }
+        .btn { padding: 10px 20px;   text-align:center; border-radius: 6px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        .btn-primary { background: var(--primary-color); color: white; }
+        .btn-outline { border: 2px solid var(--primary-color); color: var(--primary-color); }
+        .btn:hover { opacity: 0.9; transform: translateY(-2px); }
+
+
+        /* ==========================
+   Responsive Design
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+/* Tablet */
+
+@media (max-width:768px){
+
+.hero{
+    padding:50px 20px;
+}
+
+.profile-header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.profile-details{
+    text-align:left;
+}
+
+.profile-buttons{
+    justify-content:center;
+}
+
+.card{
+    padding:25px;
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:576px){
+
+.navbar{
+    flex-direction:column;
+}
+
+.navbar a{
+    width:100%;
+    text-align:center;
+}
+
+.profile-pic{
+    width:120px;
+    height:120px;
+}
+
+.profile-details p{
+    font-size:1rem;
+}
+
+.profile-details strong{
+    display:block;
+    width:auto;
+    margin-bottom:3px;
+}
+
+.profile-buttons{
+    flex-direction:column;
+}
+
+.btn{
+    width:100%;
+}
+
+.hero h1{
+    font-size:2rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.card{
+    padding:20px;
+}
+
+.container{
+    padding:15px;
+}
+
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Welcome Back</h1>
+        <p>Manage your account details and health information.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <div class="profile-header">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80" alt="Profile Picture" class="profile-pic" title="John Doe Profile Picture">
+                <div>
+                    <h2>John Doe</h2>
+                    <p style="color: #6b7280;">Patient ID: HMS-8829</p>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <p><strong>Email:</strong> john.doe@email.com</p>
+                <p><strong>Phone:</strong> +1 (555) 012-3456</p>
+                <p><strong>Address:</strong> 742 Evergreen Terrace, Springfield</p>
+            </div>
+
+            <div class="profile-buttons">
+                <a href="editProfile.html" class="btn btn-primary">Edit Profile</a>
+                <a href="changePassword.html" class="btn btn-outline">Change Password</a>
+            </div>
+        </section>
+    </main>
+
+    <footer style="text-align:center; padding: 2rem; color: #6b7280;">
+        <p>© 2026 Hospital Management System | Account Dashboard</p>
+    </footer>
+
+</body>
+</html>
+

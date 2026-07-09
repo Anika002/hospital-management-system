@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discharge Patient | Hospital Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-color: #0d9488; --bg-color: #f8fafc; --text-color: #1f2937; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar { background: #fff; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .navbar a { text-decoration: none; color: var(--primary-color); font-weight: 600; margin: 0 15px; }
+
+        /* Hero */
+        .hero { background: var(--primary-color); color: white; padding: 3rem 2rem; text-align: center; }
+
+        /* Card Form */
+        .container { max-width: 500px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; }
+        input { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        button { width: 100%; background: var(--primary-color); color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        button:hover { opacity: 0.9; }
+
+        /* Feedback Messages */
+        #messageArea { margin-top: 20px; }
+        .message { padding: 12px; border-radius: 8px; text-align: center; }
+        .success { background: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+        .error { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Discharge Patient</h1>
+        <p>Complete the discharge process securely.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Process Discharge</h2>
+            <form id="dischargeForm">
+                <div class="form-group">
+                    <label>Patient ID</label>
+                    <input type="number" id="patientId" placeholder="Enter ID number" required>
+                </div>
+                <button type="submit">Confirm Discharge</button>
+            </form>
+            <div id="messageArea"></div>
+        </section>
+    </main>
+
+    <footer style="text-align:center; padding: 2rem; color: #6b7280;">
+        <p>© 2026 Hospital Management System | Staff Portal</p>
+    </footer>
+
+    <script>
+        document.getElementById('dischargeForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const patientId = document.getElementById('patientId').value;
+            const messageArea = document.getElementById('messageArea');
+
+            if (patientId) {
+                messageArea.innerHTML = '<div class="message success">Patient (ID: ' + patientId + ') discharged successfully.</div>';
+                document.getElementById('dischargeForm').reset();
+            } else {
+                messageArea.innerHTML = '<div class="message error">Please enter a valid Patient ID.</div>';
+            }
+        });
+    </script>
+</body>
+</html>

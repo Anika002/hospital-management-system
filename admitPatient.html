@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admit Patient | Hospital Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-color: #0d9488; --bg-color: #f8fafc; --text-color: #1f2937; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar { background: #fff; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .navbar a { text-decoration: none; color: var(--primary-color); font-weight: 600; margin: 0 15px; }
+
+        /* Hero */
+        .hero { background: var(--primary-color); color: white; padding: 3rem 2rem; text-align: center; }
+
+        /* Form Styling */
+        .container { max-width: 700px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; }
+        input, select, textarea { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 8px; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        button { width: 100%; background: var(--primary-color); color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; margin-top: 10px; }
+        button:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Patient Admission</h1>
+        <p>Complete the admission form to register the patient.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <form action="admitPatientProcess.php" method="POST">
+                <div class="form-group">
+                    <label>Patient Full Name</label>
+                    <input type="text" name="patientName" required>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Gender</label>
+                        <select name="gender" required>
+                            <option value="">Select...</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Medical History</label>
+                    <textarea name="medicalHistory" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Admission Date</label>
+                    <input type="date" name="admissionDate" required>
+                </div>
+                <div class="form-group">
+                    <label>Room Allocation</label>
+                    <select name="room" required>
+                        <option value="">Select Room</option>
+                        <option value="Room 101">Room 101</option>
+                        <option value="Room 102">Room 102</option>
+                    </select>
+                </div>
+                <button type="submit">Submit Admission</button>
+            </form>
+        </section>
+    </main>
+
+    <footer style="text-align:center; padding: 2rem; color: #6b7280;">
+        <p>© 2026 Hospital Management System | Admin Portal</p>
+    </footer>
+
+</body>
+</html>

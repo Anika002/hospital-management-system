@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Doctor | Hospital Management System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary-color: #0d9488; --bg-color: #f8fafc; --text-color: #1f2937; }
+        body { font-family: 'Poppins', sans-serif; background-color: var(--bg-color); color: var(--text-color); margin: 0; line-height: 1.6; }
+
+        /* Navbar */
+        .navbar { background: #fff; padding: 1rem; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .navbar a { text-decoration: none; color: var(--primary-color); font-weight: 600; margin: 0 15px; }
+
+        /* Hero */
+        .hero { background: var(--primary-color); color: white; padding: 3rem 2rem; text-align: center; }
+
+        /* Form Card */
+        .container { max-width: 600px; margin: 40px auto; padding: 0 20px; }
+        .card { background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        
+        .form-group { margin-bottom: 20px; }
+        label { display: block; font-weight: 600; margin-bottom: 8px; }
+        input { width: 100%; padding: 12px; border: 1px solid #e2e8f0; border-radius: 8px; box-sizing: border-box; }
+        
+        button { width: 100%; background: var(--primary-color); color: white; border: none; padding: 14px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        button:hover { opacity: 0.9; }
+
+        /* Messages */
+        .message { padding: 15px; border-radius: 8px; margin-top: 20px; text-align: center; }
+        .success { background: #d1fae5; color: #065f46; border: 1px solid #a7f3d0; }
+        .error { background: #fee2e2; color: #991b1b; border: 1px solid #fecaca; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+    <header class="hero">
+        <h1>Doctor Management</h1>
+        <p>Register new medical professionals into the system.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>Add New Doctor</h2>
+            <form id="addDoctorForm">
+                <div class="form-group">
+                    <label>Doctor ID</label>
+                    <input type="number" id="doctorId" required>
+                </div>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="doctorName" required>
+                </div>
+                <div class="form-group">
+                    <label>Address</label>
+                    <input type="text" id="doctorAddress" required>
+                </div>
+                <div class="form-group">
+                    <label>Specialization</label>
+                    <input type="text" id="doctorSpecialization" required>
+                </div>
+                <button type="submit">Register Doctor</button>
+            </form>
+            <div id="messageArea"></div>
+        </section>
+    </main>
+
+    <script>
+        document.getElementById('addDoctorForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const messageArea = document.getElementById('messageArea');
+            // Simplified validation check
+            messageArea.innerHTML = '<div class="message success">Doctor registered successfully!</div>';
+            document.getElementById('addDoctorForm').reset();
+        });
+    </script>
+</body>
+</html>
